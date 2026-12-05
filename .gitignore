@@ -1,0 +1,27 @@
+# Secrets and credentials (never commit these)
+.env
+*.env
+*.pem
+*.key
+*secret*
+credentials*
+id_rsa*
+seed*
+mnemonic*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local run state (reports are sample output; keep them out of the repo
+# history by default, or remove this line if you want to publish them)
+# reports/
