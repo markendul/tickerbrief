@@ -1,0 +1,18 @@
+[0.0-6.2] Meet ticker brief, and AI research analyst for tokenized stocks on base.
+[6.2-11.6] Not a watchdog, it does not monitor prices around the clock, send alerts, or trade.
+[11.6-16.0] You ask it about a ticker, and it writes you a readable analyst brief.
+[16.0-20.0] A verdict, the key facts, the risks, and what to watch next.
+[20.0-21.6] Here it is, running live.
+[21.6-24.8] One command, report NVDA.
+[24.8-29.1] It fetches the token from the Coinbase tokenized stocks API.
+[29.1-33.7] It reads the chain link nav feed on base, and checks the arrow drum price.
+[33.7-36.0] For Nvidia, the verdict is neutral.
+[36.0-40.4] Nav $134, eight cents frozen since Friday.
+[40.4-48.4] Dex price $134, 24 cents, gap plus 0.12%, decks versus frozen Friday nav.
+[48.4-58.3] For Tesla, also neutral, nav $405, 88 cents, frozen Friday, decks $408, 96 cents, gap plus
+[58.3-62.9] 0.76%, decks versus frozen Friday nav.
+[62.9-66.8] Both gaps are live decks prices versus a frozen Friday nav.
+[66.8-72.2] Nav follows the market 24 hours a day, five days a week, while decks pools trade 24.7.
+[72.2-76.1] So on a weekend, ticker brief caps the verdict that neutral.
+[76.1-82.4] Every figure comes from a live run, checked December 5th, 2026 at 1343WIB.
+[82.4-86.3] ticker brief, base stocks maxing season, agente stock finance.
