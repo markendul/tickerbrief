@@ -1,11 +1,11 @@
-# X Post Draft — TickerBrief (DO NOT POST — draft only)
+# X Post Draft - TickerBrief (DO NOT POST - draft only)
 
 Post this from the user's own X account (@EndulMark). Attach the demo video file
 `demo-video.mp4` to the post. Do not post from any agent.
 
 ## Post text (copy-paste)
 
-Meet TickerBrief — an AI research analyst for tokenized stocks on Base.
+Meet TickerBrief - an AI research analyst for tokenized stocks on Base.
 
 Ask about a ticker, get a real report: verdict, key facts, risks, what to watch. Live Chainlink NAV + Aerodrome prices. Research only, no trading.
 

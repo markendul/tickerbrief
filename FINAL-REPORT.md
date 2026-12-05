@@ -1,10 +1,10 @@
-# FINAL REPORT — TickerBrief (Base Stocks Maxxing Season, Agentic Stock Finance)
+# FINAL REPORT - TickerBrief (Base Stocks Maxxing Season, Agentic Stock Finance)
 
 Built: Dec 5, 2026. Submission deadline: **Dec 12, 2026, 11:59 PM UTC**.
 
 ## What was built
 
-**TickerBrief** — an AI research analyst agent for tokenized stocks on Base. On demand
+**TickerBrief** - an AI research analyst agent for tokenized stocks on Base. On demand
 (`report <TICKER>`) or daily (`brief`), it fetches live data, compares the Aerodrome DEX
 price on Base with the Chainlink NAV, checks whether the NAV feed is fresh or stale, notes
 corporate actions, and writes a short analyst report: verdict (bullish / bearish / neutral
@@ -18,22 +18,22 @@ StockSentinel (github.com/phee24/stocksentinel) is a watchdog: it monitors DEX p
 Chainlink NAV around the clock, detects dislocation and corporate actions, and publishes
 on-chain signals (SignalLog). TickerBrief is a different kind of agent: a research analyst
 that answers "what does this mean?" in a readable report. No monitoring loop, no alerts,
-no signals feed, no trade execution. (Name check: "TickerDesk" was rejected — tickerdesk.io
+no signals feed, no trade execution. (Name check: "TickerDesk" was rejected - tickerdesk.io
 is a live stock-research product; "TickerBrief" was verified free of any product by that
 name in this track.)
 
 ## Links
 
 - Local git repo: `~/workspace/stocks-maxxing/` (commits: `fd64060` + video/docs commit; see `git log`)
-- GitHub repo: NOT YET CREATED — `gh` is not authenticated in this VM. Push instructions are in
+- GitHub repo: NOT YET CREATED - `gh` is not authenticated in this VM. Push instructions are in
   `README.md` and `SUBMISSION-CHECKLIST.md`. Intended URL: https://github.com/markendul/tickerbrief
-- Demo video: `demo-video.mp4` — 87.05 s, 1280x720, H.264 + AAC, 2.8 MB. Sources in `video/`.
-- X post draft: `X-POST-DRAFT.md` (draft only — not posted)
+- Demo video: `demo-video.mp4` - 87.07 s, 1280x720, H.264 + AAC, 2.8 MB. Sources in `video/`.
+- X post draft: `X-POST-DRAFT.md` (draft only - not posted)
 - Submission checklist: `SUBMISSION-CHECKLIST.md` (all form fields pre-filled)
 - Agent: `agent/tickerbrief.py` (Python 3.12, stdlib only, no paid deps)
 - Research: `research/RULES-AND-DIFFERENTIATION.md`, `research/LIVE-DATA.md`
 
-## Evidence — live checks (all run from this VM, Dec 5, 2026)
+## Evidence - live checks (all run from this VM, Dec 5, 2026)
 
 | Check | Time (WIB) | Result |
 |---|---|---|
@@ -45,7 +45,7 @@ name in this track.)
 | `brief` (NVDA/TSLA/AAPL/MSFT) | 13:42:42 | All Neutral; AAPL +0.05%, MSFT +0.18%; all Chainlink cross-checks +0.0000% |
 | Fresh runs for the video | 13:43:46 / 13:43:51 | NVDA DEX $134.24, gap +0.12%; TSLA DEX $408.96, gap +0.76%; both Neutral |
 
-Real reports saved in `reports/` (5 files, timestamped). NAV was frozen as expected — Saturday,
+Real reports saved in `reports/` (5 files, timestamped). NAV was frozen as expected - Saturday,
 markets closed; the agent labels every gap "DEX vs frozen Friday NAV". Direct on-chain DEX
 quoting failed during research (`getReserves` reverted, `slot0` ABI decode failed), so DEX prices
 come from DexScreener on verified Aerodrome pool addresses; this is documented in the code and README.
@@ -55,7 +55,7 @@ come from DexScreener on verified Aerodrome pool addresses; this is documented i
 - Transcription check: faster-whisper transcript of the full voiceover matches the script and the
   live runs; only ASR renderings differ ("chain link" = Chainlink, "decks" = DEX, "arrow drum" =
   Aerodrome). The closing "TickerBrief." was confirmed spoken via a base-model re-check.
-- Frame inspection: 9 frames extracted, 7 inspected — readable, no typos, no overflow. Two defects
+- Frame inspection: 9 frames extracted, 7 inspected - readable, no typos, no overflow. Two defects
   found and fixed before delivery (ticker-tape/footer overlap; gap-bar marker scaling).
 - Number verification: every on-screen figure cross-checked against the fresh live reports and the
   research files; no figure invented. On-screen text, voiceover, and data all agree.
@@ -71,9 +71,9 @@ come from DexScreener on verified Aerodrome pool addresses; this is documented i
   favorably, projects enabling trading for US users are ineligible. Indonesia is not named; only
   OFAC-sanctioned regions are excluded.
 - Judging percentages (50% traction / 25% product / 25% public build) appear only in secondary
-  coverage, NOT on the fetched official pages — treat as unverified.
+  coverage, NOT on the fetched official pages - treat as unverified.
 - If you win: identity/age/residency proof, verification + sanctions screening, IRS W-8BEN,
-  wallet address, signed declaration — within 7 days of first notification or forfeited.
+  wallet address, signed declaration - within 7 days of first notification or forfeited.
 
 ## What is left for the user
 
