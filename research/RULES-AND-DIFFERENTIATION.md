@@ -1,4 +1,4 @@
-# Base Stocks Maxxing Season — Rules and Differentiation
+# Base Stocks Maxxing Season - Rules and Differentiation
 
 **Checked:** 5 December 2026, ~13:39 WIB (06:39 UTC), by research subagent.
 **Sources fetched directly:**
@@ -32,7 +32,7 @@ The campaign page's entire published description of the Agentic Stock Finance tr
 
 > "Build agents that research, earn or trade around tokenized stocks in novel ways."
 
-There is **no more detailed "Show us" / example-ideas / per-track requirements text for this track in the fetched campaign page** (neither in the text fetch nor in the raw HTML served on 5 Dec 2026). The rules say each Track Section on the Quest Page "describes the Track, gives any example ideas and 'Show us' guidance, and sets out the prizes for that Track" and that the Quest Page including every Track Section "is part of these Official Rules" — but as fetched, the track cards contain only the one-sentence description and the prize total. Treat any more specific track requirement as **unverified** until the live page is re-checked in a real browser.
+There is **no more detailed "Show us" / example-ideas / per-track requirements text for this track in the fetched campaign page** (neither in the text fetch nor in the raw HTML served on 5 Dec 2026). The rules say each Track Section on the Quest Page "describes the Track, gives any example ideas and 'Show us' guidance, and sets out the prizes for that Track" and that the Quest Page including every Track Section "is part of these Official Rules" - but as fetched, the track cards contain only the one-sentence description and the prize total. Treat any more specific track requirement as **unverified** until the live page is re-checked in a real browser.
 
 What a project must do / show, from the rules (applies to all tracks):
 
@@ -60,7 +60,7 @@ From the campaign page (fetched 5 Dec 2026):
 - "Each track has a Base prize pool. Launchpad partners add their own prizes, incentives, and other support on top."
 - Total: "$100,000+ in Rewards". The campaign FAQ breaks the total down differently: "The total includes: - $50,000 in Base-track prizes. - $48,000 across partner prizes. - $6,000 for the community-voted build-in-public award." Note the inconsistency: the three track pools on the same page sum to $105,000, which does not match the FAQ's "$50,000 in Base-track prizes". **Do not quote a per-track figure as settled without re-checking the live page; the $21,000 Agentic figure is what the track card itself shows.**
 - Build-in-public award: $6,000, community-voted. "Share your journey on X throughout the season and tag @buildonbase. The community votes for the winning team under the published voting rules. The winner receives $6,000, included in the campaign's $100,000+ total rewards."
-- **Per-place split (1st/2nd/3rd) within the Agentic track: NOT published on the pages fetched.** Neither the campaign page nor the rules state how the $21,000 is divided or how many winners the track has. The rules only say prizes (number, amount, form of payment) "are set out in that Track's Track Section" — as fetched, the Track Section shows only the $21,000 total. **Unverified; do not invent a split.**
+- **Per-place split (1st/2nd/3rd) within the Agentic track: NOT published on the pages fetched.** Neither the campaign page nor the rules state how the $21,000 is divided or how many winners the track has. The rules only say prizes (number, amount, form of payment) "are set out in that Track's Track Section" - as fetched, the Track Section shows only the $21,000 total. **Unverified; do not invent a split.**
 - Prizes are stated in USD and, unless the Quest Page says otherwise, "paid in USDC on the Base network". Delivery "normally within thirty (30) days after verification is complete", to a wallet address the winner provides. Prizes are non-transferable; winners are responsible for taxes. "A prize does not represent an investment in, or a grant of equity in, any project."
 - Partner tracks: prizes are funded and awarded by the applicable Partner, who is solely responsible for delivering them; a submission may win both a Track prize and a Partner Track prize unless the Quest Page says otherwise.
 
@@ -124,15 +124,15 @@ That information "may include: proof of identity, age, and residence; identity v
 
 ---
 
-## 9. StockSentinel — what it is
+## 9. StockSentinel - what it is
 
 Repo: https://github.com/phee24/stocksentinel (public, created 2026-11-21, 1 commit, 0 stars at time of check). Self-described entry for the same competition, same track:
 
-> "**An autonomous watchdog agent for tokenized stocks (B20) on Base.** Entry for **Base Stocks Maxxing Season — Track: Agentic Stock Finance** (Base Builder Quest, Coinbase Technologies)."
+> "**An autonomous watchdog agent for tokenized stocks (B20) on Base.** Entry for **Base Stocks Maxxing Season - Track: Agentic Stock Finance** (Base Builder Quest, Coinbase Technologies)."
 
 The problem it states:
 
-> "Tokenized stocks on Base trade **24/7** on DEXes, but their official NAV (Chainlink) follows the underlying equity market **24/5** and *freezes during corporate actions*. Holders are blind to two things: 1. **Dislocations** — the DEX price drifting away from NAV outside market hours. 2. **Corporate actions** — splits/dividends that change each token's redemption `multiplier`, sometimes scheduled onchain days in advance. StockSentinel watches both, around the clock, and publishes what it finds."
+> "Tokenized stocks on Base trade **24/7** on DEXes, but their official NAV (Chainlink) follows the underlying equity market **24/5** and *freezes during corporate actions*. Holders are blind to two things: 1. **Dislocations** - the DEX price drifting away from NAV outside market hours. 2. **Corporate actions** - splits/dividends that change each token's redemption `multiplier`, sometimes scheduled onchain days in advance. StockSentinel watches both, around the clock, and publishes what it finds."
 
 What it does:
 
@@ -147,11 +147,11 @@ What it does:
 - Live catches cited: MSTRc at a -3.8% discount to NAV on Aerodrome while Chainlink NAV was frozen for the weekend; the SNDK 1-to-8 multiplier split recorded onchain via ERC-8056 (block 59674150, announced ~19 hours before its 2026-11-20T05:00Z effective time).
 - Architecture: `src/api/` (Tokenized Stocks API client); `src/chain/` (onchain readers: Chainlink feeds, B20 tokens, Aerodrome pools, ERC-8056 event radar); `src/engine/` (dislocation engine, corporate-action radar diff layer); `src/report/` (signal feed, daily brief, static dashboard, per-token report); `src/anchor/` (Base Sepolia digest anchoring, `signalLog.ts`, deploy script); `contracts/SignalLog.sol` (attestation contract, testnet); `data/` (snapshots, feeds, briefs, reports, dashboard, radar/anchor state). Status at check: Phase 2 (D4, D6, D7, D8) complete 2026-11-21; D7 anchor code complete but funding-blocked; soak run running as a systemd service on 10-minute cycles; 24 unit tests passing.
 
-## 10. Differentiation statement — our project vs StockSentinel
+## 10. Differentiation statement - our project vs StockSentinel
 
 **Differentiation statement (for the submission and demo):**
 
-> StockSentinel is a watchdog: it monitors prices against NAV around the clock and raises signals when something moves. TickerDesk is not a watchdog. It is an AI research analyst for tokenized stocks on Base: you ask it about a ticker and it writes you a readable analyst brief — a verdict, the key facts with sources, the risks, and what to watch next — grounded in the same onchain data (Chainlink NAV, DEX prices, corporate actions, supply and multipliers), but answering "what does this mean?" instead of "did something move?". No monitoring loop, no alerts, no signals feed, no dashboard of dislocations, and no trade execution. The output is the report itself: a human-readable brief a holder can act on, with every claim traceable to its source, and a digest hash anchored on Base Sepolia so each brief is verifiable onchain.
+> StockSentinel is a watchdog: it monitors prices against NAV around the clock and raises signals when something moves. TickerDesk is not a watchdog. It is an AI research analyst for tokenized stocks on Base: you ask it about a ticker and it writes you a readable analyst brief - a verdict, the key facts with sources, the risks, and what to watch next - grounded in the same onchain data (Chainlink NAV, DEX prices, corporate actions, supply and multipliers), but answering "what does this mean?" instead of "did something move?". No monitoring loop, no alerts, no signals feed, no dashboard of dislocations, and no trade execution. The output is the report itself: a human-readable brief a holder can act on, with every claim traceable to its source, and a digest hash anchored on Base Sepolia so each brief is verifiable onchain.
 
 Key contrasts:
 
@@ -168,14 +168,14 @@ Key contrasts:
 
 Notes for the build:
 
-- The closest competing entry found in a third-party map of the track is B20 Watchtower ("pay per call via x402 for an analyst report that compares Base tokenized-stock prices with Chainlink NAV and flags stale feeds") — i.e. other entrants are converging on NAV-vs-price reports. Our brief must go beyond NAV comparison: valuation context, earnings/catalysts, risks, and "what to watch" are what make it an analyst rather than a NAV checker. Keep the verdict clearly framed as research/education, not investment advice, and never claim rights in the underlying company (per Rule 6).
+- The closest competing entry found in a third-party map of the track is B20 Watchtower ("pay per call via x402 for an analyst report that compares Base tokenized-stock prices with Chainlink NAV and flags stale feeds") - i.e. other entrants are converging on NAV-vs-price reports. Our brief must go beyond NAV comparison: valuation context, earnings/catalysts, risks, and "what to watch" are what make it an analyst rather than a NAV checker. Keep the verdict clearly framed as research/education, not investment advice, and never claim rights in the underlying company (per Rule 6).
 - StockSentinel's per-token report (`npm run token -- NVDA`) is the nearest overlap in form (a one-ticker Markdown report). Differentiate on content: narrative verdict + risks + watchlist, sourced and cited, rather than a state/history dump.
 
-## 11. Project name check — "TickerDesk"
+## 11. Project name check - "TickerDesk"
 
 **"TickerDesk" is taken / confusingly in use. Do not use it as-is.**
 
-- **tickerdesk.io is a live stock-research product.** Search results show `tickerdesk.io/reports/smid_setup_2026-10-27_1615.pdf` — "SMID SETUP BUILDER, Pre-Breakout VCP Watchlist, Qullamaggie Methodology", dated October 27, 2026, with per-ticker setup grades, pivots, catalysts and risk notes. It is an active, same-domain (stock research reports) product under exactly this name.
+- **tickerdesk.io is a live stock-research product.** Search results show `tickerdesk.io/reports/smid_setup_2026-10-27_1615.pdf` - "SMID SETUP BUILDER, Pre-Breakout VCP Watchlist, Qullamaggie Methodology", dated October 27, 2026, with per-ticker setup grades, pivots, catalysts and risk notes. It is an active, same-domain (stock research reports) product under exactly this name.
 - A separate, similarly named product also exists: "TickerBase: Stock Research" (App Store), a stock research app with financials, DCF, screener and an AI assistant ("Athena").
 - No result tied the name "TickerDesk" to a Base Stocks Maxxing entry specifically, but the name collision is with a live stock-research product, which is worse than a track collision: it creates brand confusion in exactly our category and weakens originality claims in the submission.
 - **Suggested replacement: "TickerBrief".** Keeps the ticker + desk/brief idea, matches the product (briefs), and no conflicting product surfaced in the searches run. Alternatives if that also collides on re-check: "BriefDesk", "AnalystDesk", "The Ticker Brief". Re-verify the chosen name with one more web search before putting it in the submission.
@@ -184,9 +184,9 @@ Notes for the build:
 
 ## 12. Open / unverified items (do not present as fact)
 
-1. Per-place prize split inside the $21,000 Agentic pool (1st/2nd/3rd amounts, number of winners) — not on the fetched official pages.
-2. Judging criteria percentages (50% traction / 25% product quality / 25% public build) — secondary sources only; not on the fetched official pages.
-3. Any detailed "Show us" requirements for the Agentic track beyond the one-sentence description — not in the fetched page; the live page may render more in a browser.
-4. Indonesia eligibility — not named in the rules; only OFAC-sanctioned regions are excluded.
-5. The FAQ's "$50,000 in Base-track prizes" vs the track cards summing to $105,000 — inconsistent on the official page itself.
-6. Winner announcement date — the campaign timeline says only "Prizes / Winners announced" after Dec 12, with no date given on the fetched pages.
+1. Per-place prize split inside the $21,000 Agentic pool (1st/2nd/3rd amounts, number of winners) - not on the fetched official pages.
+2. Judging criteria percentages (50% traction / 25% product quality / 25% public build) - secondary sources only; not on the fetched official pages.
+3. Any detailed "Show us" requirements for the Agentic track beyond the one-sentence description - not in the fetched page; the live page may render more in a browser.
+4. Indonesia eligibility - not named in the rules; only OFAC-sanctioned regions are excluded.
+5. The FAQ's "$50,000 in Base-track prizes" vs the track cards summing to $105,000 - inconsistent on the official page itself.
+6. Winner announcement date - the campaign timeline says only "Prizes / Winners announced" after Dec 12, with no date given on the fetched pages.
